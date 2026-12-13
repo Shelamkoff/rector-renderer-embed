@@ -13,9 +13,9 @@ const ICON_PLAY = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24
  * Embed block renderer — uses shared buildPlayer() for identical DOM structure.
  * Data: { service, videoId, caption?, cover?, title?, duration? }
  * @param {string} classPrefix
- * @param {Record<string, import('../../../shared/localeTypes').LocaleValue>} locale
+ * @param {Record<string, import('@shelamkoff/rector-model/shared/localeTypes.js').LocaleValue>} locale
  * @param {import('../../../shared/embedPreview.js').EmbedPreviewOptions} [options]
- * @returns {import('../../runtimeTypes.js').BlockRendererDefinition<import('../../../shared/blockDataTypes.js').EmbedBlock>}
+ * @returns {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').BlockRendererDefinition<import('@shelamkoff/rector-model/shared/blockDataTypes.js').EmbedBlock>}
  */
 export function createEmbedRenderer(classPrefix, locale, options = {}) {
   const config = Object.freeze({ ...options })
@@ -29,8 +29,8 @@ export function createEmbedRenderer(classPrefix, locale, options = {}) {
     styles: [styles],
 
     /**
-     * @param {import('../../../shared/blockDataTypes.js').EmbedBlock} block
-     * @param {import('../../runtimeTypes.js').InlineParser} parseInline
+     * @param {import('@shelamkoff/rector-model/shared/blockDataTypes.js').EmbedBlock} block
+     * @param {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').InlineParser} parseInline
      * @returns {HTMLElement}
      */
     render(block, parseInline, context = { ownerDocument: globalThis.document }) {
