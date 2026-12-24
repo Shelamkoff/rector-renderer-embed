@@ -128,9 +128,14 @@
 
 @media (prefers-reduced-motion: reduce) {
   .editor-embed__play-btn,
-  .editor-embed__player--playing .editor-embed__preview {
+  .editor-embed__play-btn:hover {
     transition: none;
     animation: none;
+  }
+
+  .editor-embed__player--playing .editor-embed__preview,
+  .editor-embed__player--playing .editor-embed__placeholder {
+    display: none;
   }
 }
 

@@ -56,7 +56,7 @@ export function createEmbedRenderer(classPrefix, locale, options = {}) {
 
       // Wire play button
       /** @type {HTMLElement | null} */
-      const playBtn = result.player.querySelector(`.${classPrefix}-embed__play-btn`)
+      const playBtn = result.player.querySelector('button')
       const Controller = context.ownerDocument.defaultView?.AbortController ?? AbortController
       const preview = new Controller()
       let disposed = false

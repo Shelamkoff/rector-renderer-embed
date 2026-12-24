@@ -114,7 +114,7 @@ export function buildPlayer(opts) {
     const embedUrl = svc?.embedUrl(videoId)
     if (!embedUrl) return
 
-    player.classList.add(`${prefix}__player--playing`)
+    player.classList.add(...partClass('player--playing').split(' '))
 
     const iframe = ownerDocument.createElement('iframe')
     setSafeUrlAttribute(iframe, 'src', embedUrl, 'external')
